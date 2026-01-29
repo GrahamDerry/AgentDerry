@@ -1,0 +1,28 @@
+Notes December 14
+
+make docx indexable 
+
+Notes December 14
+
+take a look in the database
+
+The answering of the RAG is too narrow. Students are going to have questions that are related to the video, but not necessarily in the transcript. It needs to use the RAG as a base, and a first reference, but also use generalized LLM knowledge on top of that. 
+
+
+
+Don't need to add all the disclaimers. It's ok the students don't know what is pure rag, versus what is general knowledge from LLM. However, keep the disclaimer when the questions
+
+
+
+Update prompt to know that the folder pointed to might be a video, but it also might be the transcript from a lesson. 
+
+Export transcript to drive button - export to folder id, box to input folder id 
+
+scan qr to see transcript
+within transcript, have button that opens up chat window, RAG of the chat transcript, 
+could each student session be able to see the live transcript, and talk about it in a chat window? Or do we have to index the chat first to talk about it.
+
+When transcript is added to google drive, an LLM call is run on it, that summarizes and indexes it, and put that information at the top, in some clear way, possibly a way that's expected in the prompt, like, look for # summary to see the summary of the conversation
+
+
+
